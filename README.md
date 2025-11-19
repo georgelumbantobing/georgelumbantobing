@@ -1,6 +1,6 @@
 # Hi, I'm George
 
-I like building small, sharp systems in C, Lisp, and friends.
+I like building small, sharp systems in C and LISP.
 
 - low-level storage engines, databases, interpreters  
 - evented / streaming-style systems and minimal runtimes  
